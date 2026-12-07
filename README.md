@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="736" height="245" alt="Untitled282_20261102125647" src="https://github.com/user-attachments/assets/6984f82e-060f-4652-9a46-2b4d3e093f58" />
+<img width="736" height="245" alt="image" src="https://github.com/user-attachments/assets/59a8aaf2-1a14-4289-afbe-3f18a6c60db6" />
 
 
 <img width="150" height="20" alt="tumblr_cc1777254d2f67fcbfbd627e7cc64f2a_0561e2cb_250" src="https://github.com/user-attachments/assets/2f0ba089-7985-4b0a-8a4e-20fff4171894" />
