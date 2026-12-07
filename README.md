@@ -25,7 +25,6 @@ $\color{#FFB7C8}{\textit{♡ 𝙏𝘼𝙆𝙀𝙉. 𝙄 𝙡𝙤𝙫𝙚 𝙢�
 $\color{#FFB7C8}{\textit{╰─────────╮♡╭─────────╯
  }}$
 
-<img width="634" height="45" alt="IMG_6854" src="https://github.com/user-attachments/assets/4d2fd003-5bc8-4c90-9d98-b46baec09373" />
 
 $\color{#D991B6}{\textit{────・♡・────}}$
 
