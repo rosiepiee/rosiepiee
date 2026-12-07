@@ -7,6 +7,7 @@
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFB7C8&width=435&lines=%E2%99%A1+Have+no+fear%2C+Amy+Rose+is+here+!+%E2%99%A1)](https://git.io/typing-svg)
+<img width="1834" height="73" alt="tumblr_27680f18e25297e4a6634dfe45b5c80c_2e210e49_2048" src="https://github.com/user-attachments/assets/4656ef0c-d129-4cbc-960b-46f8ed04e73c" />
 
 
 $\color{#FFB7C8}{\textit{˙ . ꒷ 🍰 . 𖦹˙—
@@ -23,6 +24,7 @@ $\color{#FFB7C8}{\textit{♡ 𝙏𝘼𝙆𝙀𝙉. 𝙄 𝙡𝙤𝙫𝙚 𝙢�
 
 $\color{#FFB7C8}{\textit{˙ . ꒷ 🍰 . 𖦹˙—
  }}$
+<img width="1834" height="73" alt="tumblr_27680f18e25297e4a6634dfe45b5c80c_2e210e49_2048" src="https://github.com/user-attachments/assets/4656ef0c-d129-4cbc-960b-46f8ed04e73c" />
 
 
 $\color{#D991B6}{\textit{────・♡・────}}$
