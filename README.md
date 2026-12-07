@@ -11,15 +11,20 @@
 <img width="640" height="45" alt="IMG_6851" src="https://github.com/user-attachments/assets/d2333440-347d-445d-8db8-3bb6650f23c4" />
 
 
+$\color{#FFB7C8}{\textit{╰─────────╮♡╭─────────╯
+ }}$
 
-$\color{#F9E0EC}{\textit{♡ 𝙍𝙤𝙨𝙚 / 𝙍𝙤𝙨𝙞𝙚 / 𝘼𝙢𝙮 ♡ }}$ 
+$\color{#FFB7C8}{\textit{♡ 𝙍𝙤𝙨𝙚 / 𝙍𝙤𝙨𝙞𝙚 / 𝘼𝙢𝙮 ♡ }}$ 
 
 
-$\color{#F0C5DA}{\textit{♡ 𝙎𝙝𝙚 / 𝙃𝙚𝙧 , 𝙃𝙚 / 𝙃𝙞𝙢 ♡ }}$ 
+$\color{#FFB7C8}{\textit{♡ 𝙎𝙝𝙚 / 𝙃𝙚𝙧 , 𝙃𝙚 / 𝙃𝙞𝙢 ♡ }}$ 
 
-$\color{#E3A3C2}{\textit{♡ 𝘼𝙙𝙪𝙡𝙩. 𝘽𝙖𝙨𝙞𝙘 𝘿𝙉𝙄 𝙖𝙥𝙥𝙡𝙞𝙚𝙨. ♡ }}$ 
+$\color{#FFB7C8}{\textit{♡ 𝘼𝙙𝙪𝙡𝙩. 𝘽𝙖𝙨𝙞𝙘 𝘿𝙉𝙄 𝙖𝙥𝙥𝙡𝙞𝙚𝙨. ♡ }}$ 
 
-$\color{#D991B6}{\textit{♡ 𝙏𝘼𝙆𝙀𝙉. 𝙄 𝙡𝙤𝙫𝙚 𝙢𝙮 𝙥𝙖𝙧𝙩𝙣𝙚𝙧. ♡ }}$ 
+$\color{#FFB7C8}{\textit{♡ 𝙏𝘼𝙆𝙀𝙉. 𝙄 𝙡𝙤𝙫𝙚 𝙢𝙮 𝙥𝙖𝙧𝙩𝙣𝙚𝙧. ♡ }}$
+
+$\color{#FFB7C8}{\textit{╰─────────╮♡╭─────────╯
+ }}$
 
 <img width="634" height="45" alt="IMG_6854" src="https://github.com/user-attachments/assets/4d2fd003-5bc8-4c90-9d98-b46baec09373" />
 
