@@ -10,7 +10,7 @@
 
 
 
-$\color{#FFB7C8}{\textit{╰─────────╮♡╭─────────╯
+$\color{#FFB7C8}{\textit{˙ . ꒷ 🍰 . 𖦹˙—
  }}$
 
 $\color{#FFB7C8}{\textit{♡ 𝙍𝙤𝙨𝙚 / 𝙍𝙤𝙨𝙞𝙚 / 𝘼𝙢𝙮 ♡ }}$ 
@@ -22,7 +22,7 @@ $\color{#FFB7C8}{\textit{♡ 𝘼𝙙𝙪𝙡𝙩. 𝘽𝙖𝙨𝙞𝙘 𝘿𝙉
 
 $\color{#FFB7C8}{\textit{♡ 𝙏𝘼𝙆𝙀𝙉. 𝙄 𝙡𝙤𝙫𝙚 𝙢𝙮 𝙥𝙖𝙧𝙩𝙣𝙚𝙧. ♡ }}$
 
-$\color{#FFB7C8}{\textit{╰─────────╮♡╭─────────╯
+$\color{#FFB7C8}{\textit{˙ . ꒷ 🍰 . 𖦹˙—
  }}$
 
 
