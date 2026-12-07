@@ -35,8 +35,6 @@ $\color{#FFB7C8}{\textit{˙ . ꒷ 🍰 . 𖦹˙—
 
 
 
-<img width="600" height="80" alt="IMG_6858" src="https://github.com/user-attachments/assets/0758ec72-b655-4824-9c9e-078530714dca" />
-
 
 <img width="1834" height="73" alt="tumblr_27680f18e25297e4a6634dfe45b5c80c_2e210e49_2048" src="https://github.com/user-attachments/assets/4656ef0c-d129-4cbc-960b-46f8ed04e73c" />
 
