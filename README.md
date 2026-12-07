@@ -6,11 +6,7 @@
 <img width="150" height="20" alt="tumblr_cc1777254d2f67fcbfbd627e7cc64f2a_0561e2cb_250" src="https://github.com/user-attachments/assets/2f0ba089-7985-4b0a-8a4e-20fff4171894" />
 
 
-$\color{#F9E0EC}{\textit{❝ 𝙃𝙖𝙫𝙚 𝙣𝙤 𝙛𝙚𝙖𝙧
-,}}$
-
-$\color{#F0C5DA}{\textit{ 𝘼𝙢𝙮 𝙍𝙤𝙨𝙚 𝙞𝙨 𝙝𝙚𝙧𝙚
-! ❞}}$
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFB7C8&width=435&lines=%E2%99%A1+Have+no+fear%2C+Amy+Rose+is+here+!+%E2%99%A1)](https://git.io/typing-svg)
 
 <img width="640" height="45" alt="IMG_6851" src="https://github.com/user-attachments/assets/d2333440-347d-445d-8db8-3bb6650f23c4" />
 
