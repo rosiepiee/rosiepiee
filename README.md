@@ -7,8 +7,6 @@
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFB7C8&width=435&lines=%E2%99%A1+Have+no+fear%2C+Amy+Rose+is+here+!+%E2%99%A1)](https://git.io/typing-svg)
-$\color{#FFB7C8}{\textit{════════════════════════════
- }}$
 
 
 $\color{#FFB7C8}{\textit{˙ . ꒷ 🍰 . 𖦹˙—
