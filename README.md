@@ -27,11 +27,9 @@ $\color{#FFB7C8}{\textit{˙ . ꒷ 🍰 . 𖦹˙—
 <img width="1834" height="73" alt="tumblr_27680f18e25297e4a6634dfe45b5c80c_2e210e49_2048" src="https://github.com/user-attachments/assets/4656ef0c-d129-4cbc-960b-46f8ed04e73c" />
 
 
-$\color{#D991B6}{\textit{────・♡・────}}$
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=315phdhsse2yrsg5tg4hlptm77je&cover_image=true&theme=novatorem&show_offline=false&background_color=7a86e1&interchange=false&profanity=false&bar_color=ffa8e4&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
-$\color{#D991B6}{\textit{────・♡・────}}$
 
 
 
