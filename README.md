@@ -12,7 +12,7 @@ $\color{#447D4E}{\textit{I'm an adult, MDNI}}$
 
 $\color{#447D4E}{\textit{Taken! 6/4/25, love my partner to bits.}}$
 
-$\color{#447D4E}{\textit{Read strawpage for more but standard dni, just don't be a creep.}}$
+$\color{#447D4E}{\textit{Read strawpage for more about me!}}$
 
 
 <div align="center">
