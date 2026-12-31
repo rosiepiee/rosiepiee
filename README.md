@@ -6,9 +6,13 @@
 
 $\color{#447D4E}{\textit{Rose / Rosie}}$
 
-$\color{#447D4E}{\textit{She or He prns}}$
+$\color{#447D4E}{\textit{She/He pronouns}}$
 
 $\color{#447D4E}{\textit{I'm an adult, MDNI}}$
+
+$\color{#447D4E}{\textit{Taken! 6/4/25, love my partner to bits.}}$
+
+$\color{#447D4E}{\textit{Read strawpage for more but standard dni, just don't be a creep.}}$
 
 
 <div align="center">
