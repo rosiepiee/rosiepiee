@@ -10,11 +10,11 @@ $\color{#447D4E}{\textit{She/He pronouns}}$
 
 $\color{#447D4E}{\textit{I'm an adult, MDNI}}$
 
-$\color{#447D4E}{\textit{Taken! 6/4/25, love my partner to bits.}}$
+$\color{#447D4E}{\textit{Taken! 6/4/25, love my partner to bits.}}$ 
 
 $\color{#447D4E}{\textit{Read strawpage for more about me!}}$
 
-<img width="827" height="120" alt="image" src="https://github.com/user-attachments/assets/f80b9159-0922-4a41-afa6-93c9e263dbcc" />
+<img width="790" height="116" alt="image" src="https://github.com/user-attachments/assets/f80b9159-0922-4a41-afa6-93c9e263dbcc" />
 
 
 <div align="center">
